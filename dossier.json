@@ -1,0 +1,51 @@
+{
+  "also": 18,
+  "date": "FRIDAY 4 DECEMBER 2026",
+  "field_count": 16,
+  "fields": [
+    "CLIMATE",
+    "COURTS",
+    "CRIME",
+    "CULTURE",
+    "DIPLOMACY",
+    "DISASTER",
+    "ECONOMY",
+    "ENERGY",
+    "HEALTH",
+    "MIGRATION",
+    "POLITICS",
+    "SPACE",
+    "SPORT",
+    "TECH",
+    "TRANSPORT",
+    "WAR"
+  ],
+  "fields_named_on_page": 16,
+  "no_pin_scene": 3,
+  "pins": 12,
+  "png_bytes": 254494,
+  "png_sha256": "941ace776f3e65a8c348d7b7c7afbabade6af0bc89b3e6f1c238f1eb10a53ea5",
+  "region_count": 13,
+  "regions": [
+    "CARIBBEAN",
+    "EAST AFRICA",
+    "EAST ASIA",
+    "EASTERN EUROPE",
+    "GLOBAL",
+    "MIDDLE EAST",
+    "NORTH AFRICA",
+    "NORTH AMERICA",
+    "NORTHERN EUROPE",
+    "SOUTH AMERICA",
+    "SOUTH ASIA",
+    "WEST AFRICA",
+    "WESTERN EUROPE"
+  ],
+  "scenes": 13,
+  "size": [
+    1024,
+    1024
+  ],
+  "stories": 31,
+  "template": "news-image"
+}
