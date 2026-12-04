@@ -658,9 +658,9 @@ def build_dossier(png, rendered_fields):
 
 def main():
     if len(sys.argv) < 2:
-        print("usage: main.py <out.png>", file=sys.stderr)
-        return 1
-    out = sys.argv[1]
+        out = os.path.join(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"), "entry.png")
+    else:
+        out = sys.argv[1]
     img, rendered_fields = render()
     png = encode_png(img)
     if len(png) > 1024 * 1024:
